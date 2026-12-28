@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Device tree fork (LineageOS 24.0, veux + peux SKU support, Aperture/AudioFX, UpdaterOverlayVEUX) -->
+  <project path="device/xiaomi/veux" name="qtdzz/android_device_xiaomi_veux" remote="github" revision="lineage-24.0" />
+
+  <!-- Vendor proprietary blobs (matched Android 17 blobs) -->
+  <project path="vendor/xiaomi/veux" name="Karan-Frost/vendor_xiaomi_veux" remote="github" revision="seventeen" />
+
+  <!-- Kernel fork (Linux 5.4.302 sm6375, clean non-KSU + FTRACE/TRACE_GPU_MEM for Android 17 eBPF) -->
+  <project path="kernel/xiaomi/sm6375" name="qtdzz/android_kernel_xiaomi_sm6375" remote="github" revision="lineage-24.0" />
+
+  <!-- Xiaomi hardware HALs (official LineageOS 24.0) -->
+  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
+</manifest>

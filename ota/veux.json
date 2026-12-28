@@ -1,0 +1,18 @@
+[
+  {
+    "datetime": 1798409608,
+    "files": [
+      {
+        "filename": "lineage-24.0-20261227-UNOFFICIAL-veux.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha256": "558489f9e61edf0ba6a0b2544823f5001f326460af4b95a2e99a3cfa581f8b37",
+        "size": 1301552737,
+        "url": "https://github.com/qtdzz/lineage-veux-unofficial/releases/download/20261227/lineage-24.0-20261227-UNOFFICIAL-veux.zip",
+        "ota_property_files": "payload_metadata.bin:4437:130386,payload.bin:4437:1301545298,payload_properties.txt:1301549793:156,apex_info.pb:1977:1414,care_map.pb:3438:952,metadata:69:682,metadata.pb:819:1110"
+      }
+    ],
+    "type": "unofficial",
+    "version": "24.0"
+  }
+]

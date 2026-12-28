@@ -1,0 +1,22 @@
+# Build outputs & checksums (publish binaries in GitHub Releases, never in git)
+out/
+*.zip
+*.img
+*.sha256sum
+*.log
+
+# Private signing keys & secrets (NEVER commit)
+*.gpg
+*.age
+*.pem
+*.key
+*.pk8
+*.bin
+.env*
+!.env.example
+lineage-priv/
+
+# Local test & Python artifacts
+test_report.txt
+__pycache__/
+*.pyc
