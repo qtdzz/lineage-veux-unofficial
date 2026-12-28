@@ -108,7 +108,12 @@ Unlocked bootloader and HyperOS / MIUI 14 (Android 13) firmware recommended.
    ./scripts/build.sh --sync --jobs 12
    ```
    *(Pass `--tree /path/to/lineage-24` if your tree isn't at `~/lineage-24`. The script exports `SOONG_INCREMENTAL_ANALYSIS=false` to avoid Android 17 `soong_build` OOMs on systems with less than 64 GiB RAM.)*
-4. Update the OTA feed JSON for a new GitHub Release tag:
+4. Publish the GitHub Release (all 8 assets) and open the signed `ota/veux.json` PR (requires [GitHub CLI](https://cli.github.com/) `gh auth login` and configured git commit signing; add `--dry-run` to preview first):
+   ```bash
+   ./scripts/publish_release.sh --tag YYYYMMDD --out-dir /path/to/out --dry-run
+   ./scripts/publish_release.sh --tag YYYYMMDD --out-dir /path/to/out
+   ```
+   *(Or update `ota/veux.json` manually without `gh`:)*
    ```bash
    python3 ./scripts/generate_ota_json.py \
        /path/to/lineage-24.0-YYYYMMDD-UNOFFICIAL-veux.zip \
